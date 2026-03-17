@@ -1,0 +1,87 @@
+{
+  "updatedAt": "2026-03-17",
+  "currency": "KRW",
+  "weeklyBudget": 47500,
+  "weeklySpendByDay": [
+    { "day": "월", "spent": 6200 },
+    { "day": "화", "spent": 8400 },
+    { "day": "수", "spent": 5100 },
+    { "day": "목", "spent": 7900 },
+    { "day": "금", "spent": 5200 },
+    { "day": "토", "spent": 0 },
+    { "day": "일", "spent": 0 }
+  ],
+  "ingredients": [
+    {
+      "name": "닭가슴살",
+      "unit": "100g",
+      "minPrice": 7900,
+      "avgPrice": 8900,
+      "maxPrice": 9900,
+      "trend": "down",
+      "changePct": -5,
+      "topStore": {
+        "storeName": "랭킹닭컴",
+        "productName": "신선애 냉동 생 닭가슴살 100g X 50팩(5kg)",
+        "productUrl": "https://www.rankingdak.com/product/view?productCd=1499"
+      }
+    },
+    {
+      "name": "오트밀",
+      "unit": "1kg",
+      "minPrice": 10300,
+      "avgPrice": 12300,
+      "maxPrice": 14900,
+      "trend": "stable",
+      "changePct": 0,
+      "topStore": {
+        "storeName": "쿠팡",
+        "productName": "퀘이커 오트밀 1kg (검색 결과)",
+        "productUrl": "https://www.coupang.com/np/search?component=&q=%ED%80%98%EC%9D%B4%EC%BB%A4+%EC%98%A4%ED%8A%B8%EB%B0%80+1kg&channel=user"
+      }
+    },
+    {
+      "name": "그릭요거트",
+      "unit": "800g",
+      "minPrice": 19900,
+      "avgPrice": 22900,
+      "maxPrice": 25900,
+      "trend": "stable",
+      "changePct": 0,
+      "topStore": {
+        "storeName": "마켓컬리",
+        "productName": "[그릭데이] 그릭요거트 시그니처 800g",
+        "productUrl": "https://www.kurly.com/goods/1000217417"
+      }
+    },
+    {
+      "name": "아보카도",
+      "unit": "500g",
+      "minPrice": 8900,
+      "avgPrice": 9800,
+      "maxPrice": 10500,
+      "trend": "up",
+      "changePct": 3,
+      "topStore": {
+        "storeName": "쿠팡",
+        "productName": "아보카도 슬라이스(냉동) 500g",
+        "productUrl": "https://www.coupang.com/vp/products/6925320105?itemId=20283661353&vendorItemId=87370114565"
+      }
+    },
+    {
+      "name": "계란",
+      "unit": "30구",
+      "minPrice": 6500,
+      "avgPrice": 7200,
+      "maxPrice": 8200,
+      "trend": "down",
+      "changePct": -2,
+      "topStore": {
+        "storeName": "쿠팡",
+        "productName": "계란 30구 (검색 결과)",
+        "productUrl": "https://www.coupang.com/np/search?component=&q=%EA%B3%84%EB%9E%80+30%EA%B5%AC&channel=user"
+      }
+    }
+  ]
+}
+
